@@ -1,0 +1,24 @@
+ .facebook{
+    background-color: blue;
+    width: 350px;
+    height: 400px;
+
+ }
+
+.facebook h1{
+color: white;
+text-align: center;
+}
+
+.facebook input{
+    margin-left: 80px;
+}
+
+
+.facebook button{
+    margin-left: 140px;
+}
+
+
+
+
